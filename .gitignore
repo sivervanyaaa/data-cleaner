@@ -1,0 +1,27 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated reports
+cleaned_clients.csv
+invalid_clients.csv
+clients_report.xlsx
+report.txt
+
+# Generated test data
+test_clients.csv
+
+# Temporary files
+.~lock.*
+~$*.xlsx
+
+# Editor settings
+.vscode/
+
+# Secrets
+.env
